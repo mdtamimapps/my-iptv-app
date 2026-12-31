@@ -1,0 +1,8 @@
+[
+  { "id": "LIVE1", "name": "LIVE 1", "cat": "LIVE SPORTS" },
+  { "id": "LIVE2", "name": "LIVE 2", "cat": "LIVE SPORTS" },
+  { "id": "LIVEFOOTBALL", "name": "LIVE FOOTBALL", "cat": "LIVE SPORTS" },
+  { "id": "LIVECRICKET", "name": "LIVE CRICKET", "cat": "LIVE SPORTS" },
+  { "id": "TSPORTS", "name": "T Sports HD", "cat": "SPORTS" },
+  { "id": "STARSPORTS1", "name": "Star Sports 1", "cat": "SPORTS" }
+]
